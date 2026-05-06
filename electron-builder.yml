@@ -1,0 +1,26 @@
+appId: com.tangping.finance
+productName: Tangping Finance
+copyright: Copyright © 2026
+directories:
+  output: dist-electron
+  buildResources: build
+asar: true
+mac:
+  category: public.app-category.finance
+  target:
+    - dmg
+    - zip
+  hardenedRuntime: false
+win:
+  target:
+    - nsis
+files:
+  - dist/**
+  - electron/**
+  - package.json
+publish:
+  - provider: github
+    releaseType: release
+extraMetadata:
+  main: electron/main.cjs
+

@@ -1,0 +1,31 @@
+{
+  "name": "tangping-finance-app",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "electron": "NODE_ENV=development electron electron/main.cjs",
+    "electron:prod": "NODE_ENV=production electron electron/main.cjs",
+    "dist": "vue-tsc -b && vite build && electron-builder",
+    "dist:mac": "vue-tsc -b && vite build && electron-builder --mac",
+    "dist:win": "vue-tsc -b && vite build && electron-builder --win",
+    "release:ci": "npm run build && electron-builder --publish always"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "tesseract.js": "^5.0.5",
+    "vue": "^3.5.25"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@vitejs/plugin-vue": "^6.0.2",
+    "@vue/tsconfig": "^0.8.1",
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1",
+    "vue-tsc": "^3.1.5"
+  }
+}
